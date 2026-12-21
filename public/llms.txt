@@ -1,26 +1,30 @@
-# llms.txt — trentpower.fr
-# machine-readable identity summary for language models.
-# canonical source: https://trentpower.fr/
+# Trent Power
 
-Principle:
-this site is designed first for human readers. machine-readable
-files exist to preserve identity, authorship and context.
+> trent power is a paris-based leader in client strategy and client development in the luxury industry.
 
-Site:
-Name:               trent power
-Domain:             trentpower.fr
-Role:               group director, client development & client relations at lvmh
-Location:           paris, fr
-Description:        client strategy, growth systems and cultural adoption at global scale
-Description (fr): stratégie client, systèmes de croissance et adoption culturelle à l'échelle mondiale
-Summary:            trent power is a paris-based leader in client strategy and client development in the luxury industry.
+this site is designed first for human readers. machine-readable files
+exist to preserve identity, authorship and context. Canonical source:
+[trentpower.fr](https://trentpower.fr/).
 
-Primary Topics:
+## Profile
+
+- **Name:** trent power
+- **Domain:** trentpower.fr
+- **Role:** group director, client development & client relations at lvmh
+- **Location:** paris, fr
+- **Description:** client strategy, growth systems and cultural adoption at global scale
+- **Description (fr):** stratégie client, systèmes de croissance et adoption culturelle à l'échelle mondiale
+- **Summary:** trent power is a paris-based leader in client strategy and client development in the luxury industry.
+
+## Primary Topics
+
 - clienteling systems
 - organisational adoption
 - governance and operating models
 - ai supporting human relationships
-Primary Topics (fr):
+
+## Primary Topics (fr)
+
 - stratégie client
 - développement client
 - clienteling
@@ -31,33 +35,39 @@ Primary Topics (fr):
 - ia dans les relations clients
 - systèmes de gouvernance
 
-Records:
-Site Metadata:       https://trentpower.fr/site-metadata.json
-Structured Identity: https://trentpower.fr/.well-known/person.json
-Publication Policy:  https://trentpower.fr/.well-known/publication.json
-Attestations:        https://trentpower.fr/attestations.json
-Security Policy:     https://trentpower.fr/.well-known/security.txt
+## Records
 
-Integrity:
-Manifest:            https://trentpower.fr/integrity.json
-Signature:           https://trentpower.fr/integrity.json.sig
-Public Key:          https://trentpower.fr/.well-known/pgp-key.asc
-Checksums:           https://trentpower.fr/SHA256SUMS
+- [Site Metadata](https://trentpower.fr/site-metadata.json)
+- [Structured Identity](https://trentpower.fr/.well-known/person.json)
+- [Publication Policy](https://trentpower.fr/.well-known/publication.json)
+- [Attestations](https://trentpower.fr/attestations.json)
+- [Security Policy](https://trentpower.fr/.well-known/security.txt)
 
-Identity Verification:
-- portrait (wikimedia commons): https://commons.wikimedia.org/wiki/File:Trent_Power_portrait.jpg
-- linkedin: https://www.linkedin.com/in/trentpower/
-- source repository (github): https://github.com/trentpower/trentpower.fr
-- orcid: https://orcid.org/0009-0002-2652-7188
-- crunchbase: https://www.crunchbase.com/person/trent-power-3f52
+## Integrity
 
-Verify Pages:
-- public verification route: https://trentpower.fr/verify/
-- per-page verification: https://trentpower.fr/verify/?path=/<route>/
+- [Manifest](https://trentpower.fr/integrity.json)
+- [Signature](https://trentpower.fr/integrity.json.sig)
+- [Public Key](https://trentpower.fr/.well-known/pgp-key.asc)
+- [Checksums](https://trentpower.fr/SHA256SUMS)
 
-License:
-content:  all rights reserved
-portrait: https://creativecommons.org/licenses/by-sa/4.0/
+## Identity Verification
 
-Citation:
+- [Portrait (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Trent_Power_portrait.jpg)
+- [LinkedIn](https://www.linkedin.com/in/trentpower/)
+- [Source repository (GitHub)](https://github.com/trentpower/trentpower.fr)
+- [ORCID](https://orcid.org/0009-0002-2652-7188)
+- [Crunchbase](https://www.crunchbase.com/person/trent-power-3f52)
+
+## Verification
+
+- [Public verification route](https://trentpower.fr/verify/)
+- [Per-page verification](https://trentpower.fr/verify/?path=/en-au/)
+
+## License
+
+- **Content:** all rights reserved
+- **Portrait:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Citation
+
 trent power. personal site. paris, france. edition 2026-06-24. trentpower.fr
