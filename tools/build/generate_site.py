@@ -1183,23 +1183,26 @@ def main() -> int:
 
     topics_lines = "\n".join(f"- {t.lower()}" for t in canon.get("topics", []))
 
-    # build identity verification from all sameas + fixed endpoints
+    # build identity verification from all sameas + fixed endpoints.
+    # every entry is a markdown link because llms.txt readers and
+    # discovery audits expect the document to carry link syntax, not
+    # bare URLs.
     identity_lines = []
     for sa in canon["sameAs"]:
         if host_matches(sa, "linkedin.com"):
-            identity_lines.append(f"- linkedin: {sa}")
+            identity_lines.append(f"- [LinkedIn]({sa})")
         elif host_matches(sa, "github.com"):
-            identity_lines.append(f"- source repository (github): {sa}")
+            identity_lines.append(f"- [Source repository (GitHub)]({sa})")
         elif host_matches(sa, "orcid.org"):
-            identity_lines.append(f"- orcid: {sa}")
+            identity_lines.append(f"- [ORCID]({sa})")
         elif host_matches(sa, "wikidata.org"):
-            identity_lines.append(f"- wikidata: {sa}")
+            identity_lines.append(f"- [Wikidata]({sa})")
         elif host_matches(sa, "commons.wikimedia.org"):
-            identity_lines.append(f"- portrait (wikimedia commons): {sa}")
+            identity_lines.append(f"- [Portrait (Wikimedia Commons)]({sa})")
         elif host_matches(sa, "crunchbase.com"):
-            identity_lines.append(f"- crunchbase: {sa}")
+            identity_lines.append(f"- [Crunchbase]({sa})")
         else:
-            identity_lines.append(f"- {sa}")
+            identity_lines.append(f"- [{sa}]({sa})")
     # identity_lines holds only external/wikimedia/orcid identity proofs;
     # the manifest / signature / key / publication-policy URLs moved to
     # dedicated "Integrity:" and "Records:" sections below to avoid
@@ -1212,61 +1215,69 @@ def main() -> int:
 
     extra_desc_lines = ""
     if fr_description:
-        extra_desc_lines += f"\ndescription (fr): {fr_description.lower()}"
+        extra_desc_lines += f"\n- **Description (fr):** {fr_description.lower()}"
 
     extra_topic_blocks = ""
     if isinstance(ka, dict) and "fr" in ka:
-        extra_topic_blocks += "\nprimary topics (fr):\n" + "\n".join(
+        extra_topic_blocks += "\n\n## Primary Topics (fr)\n\n" + "\n".join(
             f"- {_topic_name(t).lower()}" for t in ka["fr"]
         )
 
     # no alternate-name line: the canonical identity carries no transliterated name.
     alt_name_line = ""
 
-    llms_txt = f"""# llms.txt — {domain}
-# machine-readable identity summary for language models.
-# canonical source: {base_url}/
+    llms_txt = f"""# {person["name"]}
 
-Principle:
-this site is designed first for human readers. machine-readable
-files exist to preserve identity, authorship and context.
+> {entity_summary.lower()}
 
-Site:
-Name:               {person["name"].lower()}{alt_name_line.replace("alternate name", "Alternate Name")}
-Domain:             {domain}
-Role:               {job_title.lower()} at {works_for_name.lower()}
-Location:           {person["addressLocality"].lower()}, {person["addressCountry"].lower()}
-Description:        {description.lower()}{extra_desc_lines.replace("description (fr)", "Description (fr)").replace("description (zh)", "Description (zh)")}
-Summary:            {entity_summary.lower()}
+this site is designed first for human readers. machine-readable files
+exist to preserve identity, authorship and context. Canonical source:
+[{domain}]({base_url}/).
 
-Primary Topics:
-{topics_lines}{extra_topic_blocks.replace("primary topics (fr)", "Primary Topics (fr)").replace("primary topics (zh)", "Primary Topics (zh)")}
+## Profile
 
-Records:
-Site Metadata:       {base_url}/site-metadata.json
-Structured Identity: {base_url}/.well-known/person.json
-Publication Policy:  {base_url}/.well-known/publication.json
-Attestations:        {base_url}/attestations.json
-Security Policy:     {base_url}/.well-known/security.txt
+- **Name:** {person["name"].lower()}{alt_name_line.replace("alternate name", "- **Alternate Name:**")}
+- **Domain:** {domain}
+- **Role:** {job_title.lower()} at {works_for_name.lower()}
+- **Location:** {person["addressLocality"].lower()}, {person["addressCountry"].lower()}
+- **Description:** {description.lower()}{extra_desc_lines}
+- **Summary:** {entity_summary.lower()}
 
-Integrity:
-Manifest:            {base_url}/integrity.json
-Signature:           {base_url}/integrity.json.sig
-Public Key:          {base_url}/.well-known/pgp-key.asc
-Checksums:           {base_url}/SHA256SUMS
+## Primary Topics
 
-Identity Verification:
+{topics_lines}{extra_topic_blocks}
+
+## Records
+
+- [Site Metadata]({base_url}/site-metadata.json)
+- [Structured Identity]({base_url}/.well-known/person.json)
+- [Publication Policy]({base_url}/.well-known/publication.json)
+- [Attestations]({base_url}/attestations.json)
+- [Security Policy]({base_url}/.well-known/security.txt)
+
+## Integrity
+
+- [Manifest]({base_url}/integrity.json)
+- [Signature]({base_url}/integrity.json.sig)
+- [Public Key]({base_url}/.well-known/pgp-key.asc)
+- [Checksums]({base_url}/SHA256SUMS)
+
+## Identity Verification
+
 {identity_block}
 
-Verify Pages:
-- public verification route: {base_url}/verify/
-- per-page verification: {base_url}/verify/?path=/<route>/
+## Verification
 
-License:
-content:  all rights reserved
-portrait: https://creativecommons.org/licenses/by-sa/4.0/
+- [Public verification route]({base_url}/verify/)
+- [Per-page verification]({base_url}/verify/?path=/en-au/)
 
-Citation:
+## License
+
+- **Content:** all rights reserved
+- **Portrait:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Citation
+
 {citation.lower()}
 """
 
