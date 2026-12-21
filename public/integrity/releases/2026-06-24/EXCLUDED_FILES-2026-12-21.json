@@ -25,7 +25,7 @@
       "path": "documentation/README.txt",
       "category": "build_input",
       "reason": "repo readme; archive ships its own README.txt with edition-specific contents",
-      "live_sha256": "sha256-4DhflWbgcJA1Ct83Qjn1FxXrljoQkzKLmA7l71Nge20=",
+      "live_sha256": "sha256-jMo/iI06D1oKfCoWja5LBi5JR9tIRFSr/ICUPjKJ01M=",
       "verification_note": "live site at https://trentpower.fr serves this file; the sha256 above is the value signed in /integrity.json."
     },
     {

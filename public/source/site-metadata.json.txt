@@ -65,5 +65,5 @@
     "security": "https://trentpower.fr/.well-known/security.txt",
     "attestations": "https://trentpower.fr/attestations.json"
   },
-  "asset_version": "2026-06-24.cbe1f876"
+  "asset_version": "2026-06-24.4db4deaf"
 }

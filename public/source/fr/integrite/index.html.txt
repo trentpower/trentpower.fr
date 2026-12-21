@@ -76,8 +76,8 @@
   <link rel="manifest" href="/manifest.webmanifest" type="application/manifest+json">
 
   <!-- head · 09 · rendering and assets -->
-  <link rel="stylesheet" href="/styles.css?v=2026-06-24.cbe1f876" integrity="sha384-bvtpYSjpR+qCWaC/0eMLZpfrrP/y+ZB4zU8yRqryliRBAqf6+etBXu/OrNsZMPKV">
-  <link rel="stylesheet" href="/print.css?v=2026-06-24.cbe1f876" media="print">
+  <link rel="stylesheet" href="/styles.css?v=2026-06-24.4db4deaf" integrity="sha384-XqRt4YWDTztmJjuRv3BxLFbUk82jLlbDXFAU502+4mQlEBhq6fLaXvmdDKO/gcIK">
+  <link rel="stylesheet" href="/print.css?v=2026-06-24.4db4deaf" media="print">
 
   <!-- head · 10 · structured data -->
   <script type="application/ld+json">
@@ -344,16 +344,16 @@
 </div>
 
 <!-- scripts · progressive enhancement, no telemetry -->
-<script src="/js/theme.js?v=2026-06-24.cbe1f876" integrity="sha384-BoulfjXBzTzKZepcXtJ55HOBvZ6Z1vlJ2F1/oKeG0duSBmbq+8iuuNRBq9cOEtuS" defer></script>
-<script src="/sw-register.js?v=2026-06-24.cbe1f876" integrity="sha384-S02ZUys8FBSl9T/d6ZOUzwUsIRGM7XqEu00nouu0bOBOL8fySyU4QCzOXoKwMqFU" defer></script>
-<script src="/js/reveal.js?v=2026-06-24.cbe1f876" integrity="sha384-evAfeRi0JtOyJV2Lekp1iIVgpVKolniSa1uW/y4LF6GdpyXEh9u2EYCj3+NyFWhH" defer></script>
-<script src="/js/overlay.js?v=2026-06-24.cbe1f876" integrity="sha384-n3avwjT6Y3Gt81ewRZ3xNoOJh7GWJff5pcBR40w0ysJ+pi1alr0JhK0YGD2aRu9h" defer></script>
-<script src="/verify/verification-data.js?v=2026-06-24.cbe1f876" defer></script>
-<script src="/js/copy.js?v=2026-06-24.cbe1f876" integrity="sha384-QMLMM2Hp2mANKcmISyVIIES7LBGAWLJvHturH651G/B2Xkj+zZXBE0DZ0ufyXTU4" defer></script>
-<script src="/js/edition.js?v=2026-06-24.cbe1f876" integrity="sha384-iO0w8zmiIy+PKCcn52n+bxnD8GxJcyMXMMddSHMJAjxRpRxaYbPG3dD7jRtM7oKC" defer></script>
+<script src="/js/theme.js?v=2026-06-24.4db4deaf" integrity="sha384-BoulfjXBzTzKZepcXtJ55HOBvZ6Z1vlJ2F1/oKeG0duSBmbq+8iuuNRBq9cOEtuS" defer></script>
+<script src="/sw-register.js?v=2026-06-24.4db4deaf" integrity="sha384-S02ZUys8FBSl9T/d6ZOUzwUsIRGM7XqEu00nouu0bOBOL8fySyU4QCzOXoKwMqFU" defer></script>
+<script src="/js/reveal.js?v=2026-06-24.4db4deaf" integrity="sha384-evAfeRi0JtOyJV2Lekp1iIVgpVKolniSa1uW/y4LF6GdpyXEh9u2EYCj3+NyFWhH" defer></script>
+<script src="/js/overlay.js?v=2026-06-24.4db4deaf" integrity="sha384-n3avwjT6Y3Gt81ewRZ3xNoOJh7GWJff5pcBR40w0ysJ+pi1alr0JhK0YGD2aRu9h" defer></script>
+<script src="/verify/verification-data.js?v=2026-06-24.4db4deaf" defer></script>
+<script src="/js/copy.js?v=2026-06-24.4db4deaf" integrity="sha384-QMLMM2Hp2mANKcmISyVIIES7LBGAWLJvHturH651G/B2Xkj+zZXBE0DZ0ufyXTU4" defer></script>
+<script src="/js/edition.js?v=2026-06-24.4db4deaf" integrity="sha384-iO0w8zmiIy+PKCcn52n+bxnD8GxJcyMXMMddSHMJAjxRpRxaYbPG3dD7jRtM7oKC" defer></script>
 <script src="/js/micro-interactions.js" integrity="sha384-SipxtV8ZVVFXb63JYEJvP90oeBOz53eCea8kvIC5PqEB0E072RI8dDL+foIMuVGT" defer></script>
-<script src="/js/verify-modal.js?v=2026-06-24.cbe1f876" integrity="sha384-+xGZbHDSfCxa2PF4r1ws8IRwQhTpYd66Y6StTY/vk5Be8lJEfAX2zVHcrfWJujwF" defer></script>
-<script src="/js/fonts.js?v=2026-06-24.cbe1f876" integrity="sha384-EiG/TlzurpcFRpMe/nS24e3wyghBTHg0iDPENnLzTZG7lvLG0yAjeSm4NCMuJzlT" defer></script>
+<script src="/js/verify-modal.js?v=2026-06-24.4db4deaf" integrity="sha384-+xGZbHDSfCxa2PF4r1ws8IRwQhTpYd66Y6StTY/vk5Be8lJEfAX2zVHcrfWJujwF" defer></script>
+<script src="/js/fonts.js?v=2026-06-24.4db4deaf" integrity="sha384-Ffkbne9Daf3KdELaL/9dytmdfKaAPV7oTwZuasXH5XC8kZe5l9vhAF+RdMQF0/j3" defer></script>
 
 
 <!-- body · construction rail -->
