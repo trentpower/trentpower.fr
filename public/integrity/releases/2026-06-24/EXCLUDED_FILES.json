@@ -25,7 +25,7 @@
       "path": "documentation/README.txt",
       "category": "build_input",
       "reason": "repo readme; archive ships its own README.txt with edition-specific contents",
-      "live_sha256": "sha256-pOrqapww+g92+5mHQdFngkATxLNMVUkp27F2iTYwbIE=",
+      "live_sha256": "sha256-/Yev6cFQyEJNj+qN4WsRP5tt/K0mJ7JD67TXMxP1nEM=",
       "verification_note": "live site at https://trentpower.fr serves this file; the sha256 above is the value signed in /integrity.json."
     },
     {
@@ -752,11 +752,6 @@
       "reason": "aggregated checksum or its detached signature; shipped at the release directory, not inside the archive body"
     },
     {
-      "path": "integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz",
-      "category": "release_companion",
-      "reason": "prior or in-flight release archive; never bundled inside another archive"
-    },
-    {
       "path": "integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz.sha256",
       "category": "release_companion",
       "reason": "per-archive sha256 sidecar"
@@ -765,11 +760,6 @@
       "path": "integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz.sig",
       "category": "release_companion",
       "reason": "detached signature for a release archive"
-    },
-    {
-      "path": "integrity/releases/2026-06-21/trentpower-fr-2026-06-21.zip",
-      "category": "release_companion",
-      "reason": "prior or in-flight release archive; never bundled inside another archive"
     },
     {
       "path": "integrity/releases/2026-06-21/trentpower-fr-2026-06-21.zip.sha256",

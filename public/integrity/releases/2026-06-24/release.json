@@ -13,7 +13,7 @@
     "exclusions": {
       "inline_path": "exclusions/EXCLUDED_FILES.json",
       "live_url": "https://trentpower.fr/integrity/releases/2026-06-24/EXCLUDED_FILES.json",
-      "sha256": "sha256-Iz/o0pupua56HS/kn/oqj17W0EkfICmIZbNcVM8i+bg="
+      "sha256": "sha256-e4+LyJB2K3CkQnr8QFx/US9R/sb+eULaaZmXMJtmJFs="
     },
     "integrity_redistributable": {
       "live_url": "https://trentpower.fr/integrity/releases/2026-06-24/integrity-redistributable.json",
