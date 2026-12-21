@@ -125,7 +125,7 @@ jobs:
 
       - name: Verify Playwright chromium
         run: |
-          python3 -m pip install --quiet --root-user-action=ignore --break-system-packages Pillow
+          python3 -m pip install --quiet --root-user-action=ignore --break-system-packages -r .github/requirements/visual-qa.txt Pillow
           python3 -m playwright --version
           python3 - <<'PY'
           from playwright.sync_api import sync_playwright

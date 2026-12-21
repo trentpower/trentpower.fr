@@ -17,11 +17,11 @@
   "integrity_signature": "https://trentpower.fr/integrity.json.sig",
   "public_key": "https://trentpower.fr/.well-known/pgp-key.asc",
   "key_fingerprint": "A729 591B 450D 3F59 3694 98BD 8299 1F25 04AE 0263",
-  "git_commit": "b7e2e3eaa913998ce33f4abd4f479c7fed29d4bc",
+  "git_commit": "5cd09b8a31dedad42d0c7b4689a4dad318f748cb",
   "python_version": "3.13.5",
   "builder_platform": "Linux aarch64",
   "public_file_count": 141,
-  "public_tree_sha256": "b76547f78e466be9fe2a5870f4c43f3bc60f667d90847d890a4b812b58e2ffaa",
+  "public_tree_sha256": "274155b2fd063508409858ac514aa246d4494d6d8edccdee1b2cab56389d5396",
   "gpg_fingerprint": "A729591B450D3F59369498BD82991F2504AE0263",
   "build_phases": [
     "generate",

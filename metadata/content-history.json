@@ -366,7 +366,7 @@
       "first_seen": "2026-05-15"
     },
     "source/source-manifest.json": {
-      "sha256": "sha256-nIpue2+Uzr3VKkog+dLZ9Kys3bG+jU+6hDx8aBaU+mA=",
+      "sha256": "sha256-rUiT/gJuF3N1Vc1e3v89Zs/onOckDjYXmsi2eipxZso=",
       "first_seen": "2026-12-21"
     },
     "source/apple-touch-icon.png.base64.txt": {
@@ -418,7 +418,7 @@
       "first_seen": "2026-06-24"
     },
     "source/source-manifest.json.txt": {
-      "sha256": "sha256-nIpue2+Uzr3VKkog+dLZ9Kys3bG+jU+6hDx8aBaU+mA=",
+      "sha256": "sha256-rUiT/gJuF3N1Vc1e3v89Zs/onOckDjYXmsi2eipxZso=",
       "first_seen": "2026-12-21"
     },
     "source/sitemap.xml.txt": {
@@ -470,7 +470,7 @@
       "first_seen": "2026-06-10"
     },
     "source/.well-known/build.json.txt": {
-      "sha256": "sha256-/m7w7uaTwhGVdRx8dhcATyzaXE03TLP//n0H9JDsYyc=",
+      "sha256": "sha256-lWw0f89/BnDaMWsx0nq5ap4vMCQbZLzbuLBoyK/Ogsg=",
       "first_seen": "2026-12-21"
     },
     "source/.well-known/security.txt.txt": {
@@ -1118,7 +1118,7 @@
       "first_seen": "2026-06-24"
     },
     "documentation/README.txt": {
-      "sha256": "sha256-/Yev6cFQyEJNj+qN4WsRP5tt/K0mJ7JD67TXMxP1nEM=",
+      "sha256": "sha256-4DhflWbgcJA1Ct83Qjn1FxXrljoQkzKLmA7l71Nge20=",
       "first_seen": "2026-12-21"
     },
     "source/documentation/index.html.txt": {

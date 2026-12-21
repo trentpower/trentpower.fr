@@ -1136,8 +1136,8 @@
       "mirror_bytes": 1170,
       "mirror_size_human": "1.1 KB",
       "modified": "2026-12-21",
-      "sha256": "X0sXuYtn6W9UqYz2CSeH3TlPI7+HMQOrEa0oP3sQqUo=",
-      "sha256_short": "X0sXuYtn6W9U",
+      "sha256": "eLVVBT2bIegVVQ3fN/iZABUL7dRGT8gqEH3WqiJDhlI=",
+      "sha256_short": "eLVVBT2bIegV",
       "description": "Build record. Reproducibility data for the current edition."
     },
     {
