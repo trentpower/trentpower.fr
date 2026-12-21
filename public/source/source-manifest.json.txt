@@ -1,6 +1,6 @@
 {
   "schema": "https://trentpower.fr/source/source-manifest.json",
-  "generated_at": "2026-06-24T00:00:00Z",
+  "generated_at": "2026-12-21T00:00:00Z",
   "principle": "This site is designed first for human readers. The /source/ tree mirrors public files as plain text so the bytes the live site serves can be inspected without any tooling.",
   "files": [
     {
@@ -13,9 +13,9 @@
       "size_human": "11.4 KB",
       "mirror_bytes": 11657,
       "mirror_size_human": "11.4 KB",
-      "modified": "2026-06-24",
-      "sha256": "WrpEazBQN7OGn/fFpj9Cc+5EIDmzEfhsK0IaBQrvlyA=",
-      "sha256_short": "WrpEazBQN7OG",
+      "modified": "2026-12-21",
+      "sha256": "/ZWIrqVM2KOatCYph487zEiZZnC2bVimipn2RIfDIOU=",
+      "sha256_short": "/ZWIrqVM2KOa",
       "description": "Home page. The editorial entry point."
     },
     {
@@ -28,9 +28,9 @@
       "size_human": "35.5 KB",
       "mirror_bytes": 36369,
       "mirror_size_human": "35.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "QiywEz95kuUL7m19dJEstvshdf0FoqSn/Tn8YOflfIQ=",
-      "sha256_short": "QiywEz95kuUL"
+      "modified": "2026-12-21",
+      "sha256": "Orp+SEINmnh4FyMdG/xkPqLDkDsuf+1ZqRkgfLPuHHg=",
+      "sha256_short": "Orp+SEINmnh4"
     },
     {
       "live_path": "/fr/index.html",
@@ -42,9 +42,9 @@
       "size_human": "36.8 KB",
       "mirror_bytes": 37672,
       "mirror_size_human": "36.8 KB",
-      "modified": "2026-06-24",
-      "sha256": "FLATCEhq0vNdBTds8sIdF/U7kSPACtVKzFUZrDHicKQ=",
-      "sha256_short": "FLATCEhq0vNd"
+      "modified": "2026-12-21",
+      "sha256": "UrphkjOIHULQPcB7KKG8S1yWRH35/FbM7rEkX9SK2Lo=",
+      "sha256_short": "UrphkjOIHULQ"
     },
     {
       "live_path": "/en-au/privacy/index.html",
@@ -56,9 +56,9 @@
       "size_human": "15.8 KB",
       "mirror_bytes": 16214,
       "mirror_size_human": "15.8 KB",
-      "modified": "2026-06-24",
-      "sha256": "MvSroIMx+HVs8Y4XF17Th58F2+EaOmBg0kv8xoQbWKk=",
-      "sha256_short": "MvSroIMx+HVs"
+      "modified": "2026-12-21",
+      "sha256": "67BMy3xkAYcdeoaY7HMm7tghpW2Fpc6whxK0tXFEndU=",
+      "sha256_short": "67BMy3xkAYcd"
     },
     {
       "live_path": "/fr/confidentialite/index.html",
@@ -70,9 +70,9 @@
       "size_human": "16.5 KB",
       "mirror_bytes": 16936,
       "mirror_size_human": "16.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "0Dv/js0kiFJUT2wVdEbcwyXbbazR6dHyknprfRoBfzQ=",
-      "sha256_short": "0Dv/js0kiFJU"
+      "modified": "2026-12-21",
+      "sha256": "TJZDxfRVhRLBq1ELpWT+JspMRQCLtZHuLy6/vCbfQ64=",
+      "sha256_short": "TJZDxfRVhRLB"
     },
     {
       "live_path": "/en-au/security/index.html",
@@ -84,9 +84,9 @@
       "size_human": "30.8 KB",
       "mirror_bytes": 31543,
       "mirror_size_human": "30.8 KB",
-      "modified": "2026-06-24",
-      "sha256": "iqMw8sw84CJ+hQE6C0rBkCGWyiFku8GETcN3zytylrw=",
-      "sha256_short": "iqMw8sw84CJ+"
+      "modified": "2026-12-21",
+      "sha256": "0v47fD5ZxGrUSVwFQrKvCp4BkFSzyDxPgdYjcE52x68=",
+      "sha256_short": "0v47fD5ZxGrU"
     },
     {
       "live_path": "/fr/securite/index.html",
@@ -98,9 +98,9 @@
       "size_human": "32.8 KB",
       "mirror_bytes": 33571,
       "mirror_size_human": "32.8 KB",
-      "modified": "2026-06-24",
-      "sha256": "07tYDSGZ6PGG/F/sBqn35pEa5kQAxhGWGmwGL08p+B0=",
-      "sha256_short": "07tYDSGZ6PGG"
+      "modified": "2026-12-21",
+      "sha256": "3b4TEB+yXCaFqWurSaWZxVbsHSesRCO/fMhcJ7/Ymzk=",
+      "sha256_short": "3b4TEB+yXCaF"
     },
     {
       "live_path": "/en-au/security/acknowledgments/index.html",
@@ -112,9 +112,9 @@
       "size_human": "14.9 KB",
       "mirror_bytes": 15210,
       "mirror_size_human": "14.9 KB",
-      "modified": "2026-06-24",
-      "sha256": "JzrQCzC0yzLjvzmmNeBo6dwopJP7ddUTrsdnBFR7f4c=",
-      "sha256_short": "JzrQCzC0yzLj"
+      "modified": "2026-12-21",
+      "sha256": "0A3chRQKYSmPqKb2gwUqrQIFB//cpb4dcM06bGteXrQ=",
+      "sha256_short": "0A3chRQKYSmP"
     },
     {
       "live_path": "/fr/securite/remerciements/index.html",
@@ -126,9 +126,9 @@
       "size_human": "15.3 KB",
       "mirror_bytes": 15673,
       "mirror_size_human": "15.3 KB",
-      "modified": "2026-06-24",
-      "sha256": "oDlymczdLahO2jukiEyBgHq9sRk5kTzTTrX2LIh2wrU=",
-      "sha256_short": "oDlymczdLahO"
+      "modified": "2026-12-21",
+      "sha256": "QUmsWosNDmvBl9JK8HL2MCcEP5ar2eNjCNDuTo75dAk=",
+      "sha256_short": "QUmsWosNDmvB"
     },
     {
       "live_path": "/en-au/integrity/index.html",
@@ -140,9 +140,9 @@
       "size_human": "20.2 KB",
       "mirror_bytes": 20733,
       "mirror_size_human": "20.2 KB",
-      "modified": "2026-06-24",
-      "sha256": "F+ZdwFA006XcVD7z++ys+YsycuWeXmQXWaqCDT4dPKU=",
-      "sha256_short": "F+ZdwFA006Xc"
+      "modified": "2026-12-21",
+      "sha256": "+uGwS6ri8kQYO4ix60dMDG94mC/qsvQmN8CFdBz4MCo=",
+      "sha256_short": "+uGwS6ri8kQY"
     },
     {
       "live_path": "/fr/integrite/index.html",
@@ -154,9 +154,9 @@
       "size_human": "20.7 KB",
       "mirror_bytes": 21245,
       "mirror_size_human": "20.7 KB",
-      "modified": "2026-06-24",
-      "sha256": "+SAutL38gtuTKFRveOF9/2YSn4UTgf93Cx7S/NlQEcg=",
-      "sha256_short": "+SAutL38gtuT"
+      "modified": "2026-12-21",
+      "sha256": "hfKaltbyXi2m5KMQJef0priTElcQOgMkiaF2reC++tk=",
+      "sha256_short": "hfKaltbyXi2m"
     },
     {
       "live_path": "/en-au/integrity/releases/index.html",
@@ -168,9 +168,9 @@
       "size_human": "20.9 KB",
       "mirror_bytes": 21447,
       "mirror_size_human": "20.9 KB",
-      "modified": "2026-06-24",
-      "sha256": "+kxohA+wjl/1SHkY/V5LqMGNRlKruwnEDOO6es5gIZM=",
-      "sha256_short": "+kxohA+wjl/1"
+      "modified": "2026-12-21",
+      "sha256": "WrflM7pqTASQBeML359VHFfc+dVJMiDm/E4rCab8Yp0=",
+      "sha256_short": "WrflM7pqTASQ"
     },
     {
       "live_path": "/fr/integrite/archives/index.html",
@@ -182,9 +182,9 @@
       "size_human": "21.5 KB",
       "mirror_bytes": 22008,
       "mirror_size_human": "21.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "ypR5+K3B+i2gKHXUfxhrKJ5qNEwnvHmtUImjD0dJ5Uo=",
-      "sha256_short": "ypR5+K3B+i2g"
+      "modified": "2026-12-21",
+      "sha256": "yQRt+zssPxYJEOZtYhzj9k7a0kIXSzF8/iHQ1DHQ3ZU=",
+      "sha256_short": "yQRt+zssPxYJ"
     },
     {
       "live_path": "/en-au/integrity/verify-locally/index.html",
@@ -196,9 +196,9 @@
       "size_human": "15.6 KB",
       "mirror_bytes": 15984,
       "mirror_size_human": "15.6 KB",
-      "modified": "2026-06-24",
-      "sha256": "wjkFHrw0vwklKsnUzVgdRLa930m0/XdjEZFur46tRdA=",
-      "sha256_short": "wjkFHrw0vwkl"
+      "modified": "2026-12-21",
+      "sha256": "fD7kWoc8i1K2uZ4mBscAnIZJ8IG1L/q39kBFBQHqSSY=",
+      "sha256_short": "fD7kWoc8i1K2"
     },
     {
       "live_path": "/fr/integrite/verifier-localement/index.html",
@@ -210,9 +210,9 @@
       "size_human": "16.1 KB",
       "mirror_bytes": 16470,
       "mirror_size_human": "16.1 KB",
-      "modified": "2026-06-24",
-      "sha256": "+ML11kr25t3SyIPrITj2HGC/GH8+VOLNCy8czRcfDFA=",
-      "sha256_short": "+ML11kr25t3S"
+      "modified": "2026-12-21",
+      "sha256": "0/47D1SA3IpzT3I1yyiSSPQBgPlG6fTT9i/S8RhK5sY=",
+      "sha256_short": "0/47D1SA3Ipz"
     },
     {
       "live_path": "/en-au/verify/index.html",
@@ -224,9 +224,9 @@
       "size_human": "15.7 KB",
       "mirror_bytes": 16053,
       "mirror_size_human": "15.7 KB",
-      "modified": "2026-06-24",
-      "sha256": "fHk7yIGkTcBT2qchTbYzVi9ETpcEks1B1soaMTnO/AA=",
-      "sha256_short": "fHk7yIGkTcBT"
+      "modified": "2026-12-21",
+      "sha256": "4Cd/pnRDbU0EFqLgVPWuR0bhKHdVs4ilJ4ro8+qjikM=",
+      "sha256_short": "4Cd/pnRDbU0E"
     },
     {
       "live_path": "/fr/verifier/index.html",
@@ -238,9 +238,9 @@
       "size_human": "16.1 KB",
       "mirror_bytes": 16467,
       "mirror_size_human": "16.1 KB",
-      "modified": "2026-06-24",
-      "sha256": "BrY1fH4KpWa1Mq7bEyzpT3j1ai7DJdUw04KKwLQZTDs=",
-      "sha256_short": "BrY1fH4KpWa1"
+      "modified": "2026-12-21",
+      "sha256": "VTsnMRbYgjHQTtgU6ATKyi1svZ4JJ4QWIfM9vmHbWbY=",
+      "sha256_short": "VTsnMRbYgjHQ"
     },
     {
       "live_path": "/local/index.html",
@@ -252,9 +252,9 @@
       "size_human": "23.4 KB",
       "mirror_bytes": 23967,
       "mirror_size_human": "23.4 KB",
-      "modified": "2026-06-24",
-      "sha256": "6ngg7XDPxVOe2475+A2EHkOJVPI9GUoKRhViqwY/jvw=",
-      "sha256_short": "6ngg7XDPxVOe",
+      "modified": "2026-12-21",
+      "sha256": "4NeNQzEZBUfHO+Kg0WVA6CmyPngN6AWGh2KeuVKk7c8=",
+      "sha256_short": "4NeNQzEZBUfH",
       "description": "Local Device Console. Inspect and clear the offline cache and local preferences for this device."
     },
     {
@@ -267,9 +267,9 @@
       "size_human": "24.5 KB",
       "mirror_bytes": 25067,
       "mirror_size_human": "24.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "4GWATsVjMxYmRGiU9BkgqAMpB73lrCZ4Mu59PjxxRFU=",
-      "sha256_short": "4GWATsVjMxYm",
+      "modified": "2026-12-21",
+      "sha256": "wKpDMv7/d2XL5mM9oqSwMlUDZO1+zTopyuC3mC5tAB0=",
+      "sha256_short": "wKpDMv7/d2XL",
       "description": "Test results. Signed verification snapshot of the published edition."
     },
     {
@@ -282,9 +282,9 @@
       "size_human": "13.3 KB",
       "mirror_bytes": 13597,
       "mirror_size_human": "13.3 KB",
-      "modified": "2026-06-24",
-      "sha256": "7aJFLBCIIHmrhRd5fEzcGYfrdK4jgam4Zwe53r3o6eU=",
-      "sha256_short": "7aJFLBCIIHmr",
+      "modified": "2026-12-21",
+      "sha256": "9K//gdC6FIgv0gs+QHv7vnqWRYsiKS5YV8YhV3NKRGg=",
+      "sha256_short": "9K//gdC6FIgv",
       "description": "Documentation. The signed README.pdf and plain-text README, with the PDF's hash for verification."
     },
     {
@@ -297,9 +297,9 @@
       "size_human": "13.5 KB",
       "mirror_bytes": 13868,
       "mirror_size_human": "13.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "zhvmnn0DGe09VwSfKqOPsJXk+7SioUs/CcuhzDTMvdY=",
-      "sha256_short": "zhvmnn0DGe09"
+      "modified": "2026-12-21",
+      "sha256": "XSuLLfZYUNyu+i7Mv7TJD0oC64qydM7UOD37XhuY9KE=",
+      "sha256_short": "XSuLLfZYUNyu"
     },
     {
       "live_path": "/en-au/404.html",
@@ -311,9 +311,9 @@
       "size_human": "13.4 KB",
       "mirror_bytes": 13742,
       "mirror_size_human": "13.4 KB",
-      "modified": "2026-06-24",
-      "sha256": "NuSlqPIXEncYXtjw4vCPB9ENLDk5Xp0fVwXy7A8PlsY=",
-      "sha256_short": "NuSlqPIXEncY"
+      "modified": "2026-12-21",
+      "sha256": "r2st1KzyRDwG0q0JKOm0sW8Sj9GDD88yjDheovY4uiQ=",
+      "sha256_short": "r2st1KzyRDwG"
     },
     {
       "live_path": "/en-au/500.html",
@@ -325,9 +325,9 @@
       "size_human": "13.6 KB",
       "mirror_bytes": 13888,
       "mirror_size_human": "13.6 KB",
-      "modified": "2026-06-24",
-      "sha256": "89asO2avd1Nf84ZsBf15gcq+pj6ldbB627fymJYgHXw=",
-      "sha256_short": "89asO2avd1Nf"
+      "modified": "2026-12-21",
+      "sha256": "HhvDF8YIg9Ofkek6tgsE1jCYUhYmcQr5QwFTV8R1ZNg=",
+      "sha256_short": "HhvDF8YIg9Of"
     },
     {
       "live_path": "/en-au/maintenance.html",
@@ -339,9 +339,9 @@
       "size_human": "13.9 KB",
       "mirror_bytes": 14268,
       "mirror_size_human": "13.9 KB",
-      "modified": "2026-06-24",
-      "sha256": "07lTQm35fRMKCXvwS8IkO2GpiskQSkhzyfBr0M4xQ4g=",
-      "sha256_short": "07lTQm35fRMK"
+      "modified": "2026-12-21",
+      "sha256": "Kd3h1kW3d3sAp5omQWkOymO8EcufzS6crJnAoOc+9pY=",
+      "sha256_short": "Kd3h1kW3d3sA"
     },
     {
       "live_path": "/fr/403.html",
@@ -353,9 +353,9 @@
       "size_human": "14.0 KB",
       "mirror_bytes": 14288,
       "mirror_size_human": "14.0 KB",
-      "modified": "2026-06-24",
-      "sha256": "lXSKZgqeXSVG+6Y45NqBAaDsLtbik5GchVimsZF16JQ=",
-      "sha256_short": "lXSKZgqeXSVG"
+      "modified": "2026-12-21",
+      "sha256": "6BqpeBUIfIJv2PqKo0Rfq2XV9cOC/4NFYGM/Bgf2Qq0=",
+      "sha256_short": "6BqpeBUIfIJv"
     },
     {
       "live_path": "/fr/404.html",
@@ -367,9 +367,9 @@
       "size_human": "13.7 KB",
       "mirror_bytes": 14046,
       "mirror_size_human": "13.7 KB",
-      "modified": "2026-06-24",
-      "sha256": "AknDfDVSO/rO19AKJ1REzr93hIx3zhBxbVWYPjIden8=",
-      "sha256_short": "AknDfDVSO/rO"
+      "modified": "2026-12-21",
+      "sha256": "4RZpS+LsitW3K73oQ4XtckpZC1qlD4NW8yq7+gC7l0E=",
+      "sha256_short": "4RZpS+LsitW3"
     },
     {
       "live_path": "/fr/500.html",
@@ -381,9 +381,9 @@
       "size_human": "14.0 KB",
       "mirror_bytes": 14298,
       "mirror_size_human": "14.0 KB",
-      "modified": "2026-06-24",
-      "sha256": "WPHaNoYBgtZzfUqWW/O4E8rgiS1s3jWZ25lBFVdE5OA=",
-      "sha256_short": "WPHaNoYBgtZz"
+      "modified": "2026-12-21",
+      "sha256": "Zy6qqbgFIyus4TM7BvErsyPN7Xh+0PdxGnyyo9BhqLY=",
+      "sha256_short": "Zy6qqbgFIyus"
     },
     {
       "live_path": "/fr/maintenance.html",
@@ -395,9 +395,9 @@
       "size_human": "14.3 KB",
       "mirror_bytes": 14663,
       "mirror_size_human": "14.3 KB",
-      "modified": "2026-06-24",
-      "sha256": "gZwE5z+1XzyNurZryaXATUaJ2FxOgXy+FIJAyVxqQPQ=",
-      "sha256_short": "gZwE5z+1XzyN"
+      "modified": "2026-12-21",
+      "sha256": "U28rg61cAHDXciCuqy0pKfVhGcnN8MiqKHPAMxwVxAI=",
+      "sha256_short": "U28rg61cAHDX"
     },
     {
       "live_path": "/403.html",
@@ -409,9 +409,9 @@
       "size_human": "13.6 KB",
       "mirror_bytes": 13931,
       "mirror_size_human": "13.6 KB",
-      "modified": "2026-06-24",
-      "sha256": "dkqXjo1NmJ60X3+acLLf2sQtr0rR+VF2PFQ9LMxbip4=",
-      "sha256_short": "dkqXjo1NmJ60",
+      "modified": "2026-12-21",
+      "sha256": "qlAuS+m5zSj7OrEjLTj8/ZPa7tZHLQ7pQU6O3C4y+f0=",
+      "sha256_short": "qlAuS+m5zSj7",
       "description": "Forbidden page."
     },
     {
@@ -424,9 +424,9 @@
       "size_human": "13.5 KB",
       "mirror_bytes": 13805,
       "mirror_size_human": "13.5 KB",
-      "modified": "2026-06-24",
-      "sha256": "0LGvVtiT+rE4kd+0upTYzgvMVWPnT2Mf0n4XPyJWob8=",
-      "sha256_short": "0LGvVtiT+rE4",
+      "modified": "2026-12-21",
+      "sha256": "3xktVwzuXWMdg5ymW9De9Aec/x6D0++/Kw5BrHT9pAk=",
+      "sha256_short": "3xktVwzuXWMd",
       "description": "Not found page."
     },
     {
@@ -439,9 +439,9 @@
       "size_human": "13.6 KB",
       "mirror_bytes": 13951,
       "mirror_size_human": "13.6 KB",
-      "modified": "2026-06-24",
-      "sha256": "eG6U6kJXJx9WhQoTgI/oLOFc1rkLjRrLMVUOPTVn8Qw=",
-      "sha256_short": "eG6U6kJXJx9W",
+      "modified": "2026-12-21",
+      "sha256": "xrXjZZXKcN4QujCh1YQisqnDWhkG5QInmen+I+QJn0Q=",
+      "sha256_short": "xrXjZZXKcN4Q",
       "description": "Server error page."
     },
     {
@@ -454,9 +454,9 @@
       "size_human": "14.0 KB",
       "mirror_bytes": 14331,
       "mirror_size_human": "14.0 KB",
-      "modified": "2026-06-24",
-      "sha256": "xGXC6oszgBMSM/uGDyGQBao3MRtiCVyzqVlk609AhoM=",
-      "sha256_short": "xGXC6oszgBMS",
+      "modified": "2026-12-21",
+      "sha256": "HlcNssf6sDqLrVLpGVFkCRJWRWnoMLPN7SX1KTUX+SE=",
+      "sha256_short": "HlcNssf6sDqL",
       "description": "Maintenance notice. Used during planned downtime."
     },
     {
@@ -579,13 +579,13 @@
       "name": "styles.css.txt",
       "display_name": "styles.css",
       "kind": "css",
-      "size": 152299,
-      "size_human": "148.7 KB",
-      "mirror_bytes": 348546,
-      "mirror_size_human": "340.4 KB",
-      "modified": "2026-06-21",
-      "sha256": "fu0YoxWwfwe8n94oA6tMv29SdlaK8mBtNFQIAwXupFc=",
-      "sha256_short": "fu0YoxWwfwe8",
+      "size": 151997,
+      "size_human": "148.4 KB",
+      "mirror_bytes": 348187,
+      "mirror_size_human": "340.0 KB",
+      "modified": "2026-12-21",
+      "sha256": "u7UiXqj14jMpGZ5BLwFNTN0fi9n/0GOh3JTyrKTwRxE=",
+      "sha256_short": "u7UiXqj14jMp",
       "description": "Authored stylesheet. Mirrored from source, not the minified deployed bytes."
     },
     {
@@ -733,7 +733,7 @@
       "size_human": "1.2 KB",
       "mirror_bytes": 2952,
       "mirror_size_human": "2.9 KB",
-      "modified": "2026-06-24",
+      "modified": "2026-12-21",
       "sha256": "Hj9VDtkTiD7h06erDd17opRRPBWyZDr3vstJ2h90x9g=",
       "sha256_short": "Hj9VDtkTiD7h",
       "description": "Post-paint full-font upgrade. Swaps the subset fonts for the full set."
@@ -790,9 +790,9 @@
       "size_human": "9.7 KB",
       "mirror_bytes": 9910,
       "mirror_size_human": "9.7 KB",
-      "modified": "2026-06-24",
-      "sha256": "EWUFwwZ1efgEmUZFKmNcfRBbSknKYTRLTfuNJHTmbuA=",
-      "sha256_short": "EWUFwwZ1efgE",
+      "modified": "2026-12-21",
+      "sha256": "rZ9pNbN6bzTqBjWdfxhUmklL7FuGw9rPTVFz8QGCSxI=",
+      "sha256_short": "rZ9pNbN6bzTq",
       "description": "Service worker. Offline cache for the public site."
     },
     {
@@ -831,13 +831,13 @@
       "name": "llms.txt.txt",
       "display_name": "llms.txt",
       "kind": "text",
-      "size": 2407,
+      "size": 2467,
       "size_human": "2.4 KB",
-      "mirror_bytes": 2407,
+      "mirror_bytes": 2467,
       "mirror_size_human": "2.4 KB",
-      "modified": "2026-06-24",
-      "sha256": "mebMO+PYnvKDtV/8NcrR2zaBFqp8PM1Ie3k3sTM8bNQ=",
-      "sha256_short": "mebMO+PYnvKD",
+      "modified": "2026-12-21",
+      "sha256": "5Eyh6Da+B0+/F8nPS6Wb1X4Rmsnfd2sNB3JJ0ufyy6Q=",
+      "sha256_short": "5Eyh6Da+B0+/",
       "description": "Machine-readable guidance for language models and AI systems."
     },
     {
@@ -940,9 +940,9 @@
       "size_human": "4.8 KB",
       "mirror_bytes": 4879,
       "mirror_size_human": "4.8 KB",
-      "modified": "2026-06-24",
-      "sha256": "KPeg5oU2ivDtRBwf014SkGccGRhtBpwEvjaBY61OlHg=",
-      "sha256_short": "KPeg5oU2ivDt",
+      "modified": "2026-12-21",
+      "sha256": "H+YuGF9phgTgW5UnoQhBF5Elwj2/HIkez619RvdCeI8=",
+      "sha256_short": "H+YuGF9phgTg",
       "description": "Public sitemap. URL inventory for crawlers."
     },
     {
@@ -955,7 +955,7 @@
       "size_human": "78 B",
       "mirror_bytes": 78,
       "mirror_size_human": "78 B",
-      "modified": "2026-06-24",
+      "modified": "2026-12-21",
       "sha256": "HmGaZvDaJfiBHcSXqJe5xsHyRsbbSfHM8FAxo3UcGSQ=",
       "sha256_short": "HmGaZvDaJfiB",
       "description": "Source mirror of the SHA-256 checksum for sitemap.xml."
@@ -985,9 +985,9 @@
       "size_human": "2.1 KB",
       "mirror_bytes": 2177,
       "mirror_size_human": "2.1 KB",
-      "modified": "2026-06-24",
-      "sha256": "S+FN1xjuCO9wj6oNY87C6vdLli7Ece//A+FozORDVbw=",
-      "sha256_short": "S+FN1xjuCO9w",
+      "modified": "2026-12-21",
+      "sha256": "ATHVJ0IPKB8a+cX+M5s6y0Ri1h3N//tGclbSdxerjnQ=",
+      "sha256_short": "ATHVJ0IPKB8a",
       "description": "Site-level metadata. Edition, build, asset version."
     },
     {
@@ -1000,9 +1000,9 @@
       "size_human": "3.1 KB",
       "mirror_bytes": 3152,
       "mirror_size_human": "3.1 KB",
-      "modified": "2026-06-24",
-      "sha256": "8MpbyMquNDzfnSi9iD9TSCnuHhmvzsmUhoKuN8q7/lM=",
-      "sha256_short": "8MpbyMquNDzf",
+      "modified": "2026-12-21",
+      "sha256": "x3qXR2Z4UTYPlid5LlyFmAPuONyqPnEsoADilUjcR7M=",
+      "sha256_short": "x3qXR2Z4UTYP",
       "description": "Service worker cache manifest. Files pinned for offline use."
     },
     {
@@ -1060,9 +1060,9 @@
       "size_human": "1.5 KB",
       "mirror_bytes": 1523,
       "mirror_size_human": "1.5 KB",
-      "modified": "2026-05-15",
-      "sha256": "OeE0g7hequv/sN9tRxdrCETU670FKNmHJyf5x6Zy2lI=",
-      "sha256_short": "OeE0g7hequv/",
+      "modified": "2026-12-21",
+      "sha256": "00qBiSuzkcKQg07BfjsEspCmMD33XVIDnRwgx/1L5z4=",
+      "sha256_short": "00qBiSuzkcKQ",
       "description": "Coordinated disclosure policy. Standard /.well-known/security.txt contact and scope."
     },
     {
@@ -1135,9 +1135,9 @@
       "size_human": "1.1 KB",
       "mirror_bytes": 1170,
       "mirror_size_human": "1.1 KB",
-      "modified": "2026-06-24",
-      "sha256": "TiXUk/QioGnWK9qFcDDdS/xe80Q7j4fAB6Giy6XWdzw=",
-      "sha256_short": "TiXUk/QioGnW",
+      "modified": "2026-12-21",
+      "sha256": "X0sXuYtn6W9UqYz2CSeH3TlPI7+HMQOrEa0oP3sQqUo=",
+      "sha256_short": "X0sXuYtn6W9U",
       "description": "Build record. Reproducibility data for the current edition."
     },
     {
@@ -1150,7 +1150,7 @@
       "size_human": "24.9 KB",
       "mirror_bytes": 25728,
       "mirror_size_human": "25.1 KB",
-      "modified": "2026-06-24",
+      "modified": "2026-12-21",
       "sha256": "6QzYoKuy8Mw//q1dP552OKZ/JQj8mS2qjazo2Dlfv84=",
       "sha256_short": "6QzYoKuy8Mw/",
       "description": "Apache configuration. Public-safety scanned before mirroring."
