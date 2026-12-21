@@ -436,17 +436,11 @@ Exclusions:
   release_companion   integrity/releases/2026-06-21/SHA256SUMS.sig
                       reason: aggregated checksum or its detached signature; shipped at the release directory, not inside the archive body
 
-  release_companion   integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz
-                      reason: prior or in-flight release archive; never bundled inside another archive
-
   release_companion   integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz.sha256
                       reason: per-archive sha256 sidecar
 
   release_companion   integrity/releases/2026-06-21/trentpower-fr-2026-06-21.tar.gz.sig
                       reason: detached signature for a release archive
-
-  release_companion   integrity/releases/2026-06-21/trentpower-fr-2026-06-21.zip
-                      reason: prior or in-flight release archive; never bundled inside another archive
 
   release_companion   integrity/releases/2026-06-21/trentpower-fr-2026-06-21.zip.sha256
                       reason: per-archive sha256 sidecar

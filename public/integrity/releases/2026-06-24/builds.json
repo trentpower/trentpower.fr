@@ -3,8 +3,14 @@
   "edition": "2026-06-24",
   "canonical": {
     "build_date": "2026-06-24",
-    "zip_sha256": "sha256-8IcQAZEV3v56ZHwNkJL5FI7ZrC7igY7D2a3J5DBddfE=",
-    "tar_gz_sha256": "sha256-4ll8m+Dle4EExjIzORFQSGdivI6QhGaoZiMFUFamDB4="
+    "zip_sha256": "sha256-tuRb7hUGgdcePH4nosC5dWKut2LTc7mhBTmoO+rCqIc=",
+    "tar_gz_sha256": "sha256-1WTjnZteF+ksCeqcpE7mUZpfi+yDxdd9H67iFInYmDQ="
   },
-  "rebuilds": []
+  "rebuilds": [
+    {
+      "build_date": "2026-12-21",
+      "zip_sha256": "sha256-zhnDOj2FBe67tfYXuWPHLI+6FcgXcTPSLJKiictd9dk=",
+      "tar_gz_sha256": "sha256-qShqE3Ugql1CXPIxZUxaqcKov3dF1nW6bCY5+hHjor0="
+    }
+  ]
 }
