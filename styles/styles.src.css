@@ -1442,7 +1442,6 @@ body {
   line-height: 1.32;
   color: var(--fg);
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 /* phase 51 · long mono outputs (paths, hashes) wrap cleanly on
    narrow viewports so the value column never overflows the card.
@@ -1450,7 +1449,6 @@ body {
 :is(.verify-page, .sw-reset-page, .security-page, .source-page) .record-grid samp {
   font-family: var(--mono);
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 /* phase 51 · the verify page's fingerprint as compact ledger hex.
    smaller than .integrity-fingerprint (which has wbr-broken 4-char
@@ -1491,7 +1489,6 @@ body {
 }
 .page-hash {
   overflow-wrap: anywhere;
-  word-break: break-word;
   hyphens: none;
   font-size: 0.8rem;
   line-height: 1.5;
@@ -1518,7 +1515,6 @@ body {
   background: transparent;
   padding: 0;
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 :is(.verify-page, .sw-reset-page, .security-page, .source-page) .record-meta {
   display: block;
@@ -1957,7 +1953,6 @@ body {
   /* display wraps long urls cleanly; copy returns the original. */
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  word-break: break-word;
   max-width: 100%;
 }
 .trust-code .code-cmd { color: var(--fg); }
@@ -2192,7 +2187,6 @@ body {
   color: var(--fg);
   margin: 0;
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 .integrity-rg-desc {
   font-family: var(--mono);
@@ -3943,7 +3937,6 @@ html.js.hero-static .hero-line {
 .source-entry-meta {
   max-width: 100%;
   overflow-wrap: anywhere;
-  word-break: break-word;
   white-space: normal;
   font-variant-ligatures: none;
 }
@@ -4750,7 +4743,6 @@ html.js .hero-stack .hero-line { display: block; }
   letter-spacing: 0.08em;
   color: var(--fg);
   overflow-wrap: anywhere;
-  word-break: break-word;
   user-select: text;
   -webkit-user-select: text;
 }
@@ -6308,7 +6300,6 @@ html.is-language-switching .nav {
   background: none;
   padding: 0;
   overflow-wrap: anywhere;
-  word-break: break-word;
   line-height: 1.05;
 }
 /* description carries .page-lede (global scale) plus this scope-
@@ -6385,7 +6376,6 @@ html.is-language-switching .nav {
   background: none;
   padding: 0;
   overflow-wrap: anywhere;
-  word-break: break-word;
 }
 .source-reader-page .reader-meta,
 .source-reader-page .reader-meta-date {
@@ -6770,7 +6760,6 @@ a.source-link:focus-visible {
   width: 1px; height: 1px;
   margin: -1px; padding: 0;
   overflow: hidden;
-  clip: rect(0 0 0 0);
   clip-path: inset(50%);
   border: 0;
   white-space: nowrap;
@@ -8995,7 +8984,6 @@ body[data-source-mode="raw"] .section-divider-gloss { opacity: 0; }
     padding: 0;
     margin: -1px;
     overflow: hidden;
-    clip: rect(0, 0, 0, 0);
     clip-path: inset(50%);
     white-space: nowrap;
     border: 0;
@@ -9491,7 +9479,7 @@ body[data-source-mode="raw"] .section-divider-gloss { opacity: 0; }
 .tests-page .tests-cmd {
   font-family: var(--mono); font-size: 0.78rem; line-height: 1.7; color: var(--fg2);
   background: var(--paper-record); border: 1px solid var(--rule); border-radius: 2px;
-  padding: .7rem .8rem; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
+  padding: .7rem .8rem; white-space: pre-wrap; overflow-wrap: anywhere;
 }
 .tests-page .tests-cmd__op { color: var(--accent-text); }
 
@@ -9499,7 +9487,7 @@ body[data-source-mode="raw"] .section-divider-gloss { opacity: 0; }
 .tests-page .tests-downloads { margin-block-start: clamp(1rem, 2.4vw, 1.4rem); }
 .tests-page .tests-signed { max-width: none; font-family: var(--mono); font-size: 0.72rem; line-height: 1.7; color: var(--fg3); }
 .tests-page .tests-signed strong { color: var(--fg2); font-weight: 500; }
-.tests-page .tests-fpr { color: var(--fg3); letter-spacing: .03em; overflow-wrap: anywhere; word-break: break-word; }
+.tests-page .tests-fpr { color: var(--fg3); letter-spacing: .03em; overflow-wrap: anywhere; }
 
 /* print - ink on paper */
 @media print {
