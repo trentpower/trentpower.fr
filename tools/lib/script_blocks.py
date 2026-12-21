@@ -81,22 +81,22 @@ class _ScriptCollector(HTMLParser):
             starts.append(starts[-1] + len(chunk) + 1)
         self._line_starts = starts
         self.blocks: list[ScriptBlock] = []
-        self._pending: tuple[int, int, int, dict, str] | None = None
+        self._open_script: tuple[int, int, int, dict, str] | None = None
 
     def _abs(self) -> int:
         lineno, col = self.getpos()
         return self._line_starts[lineno - 1] + col
 
     def handle_starttag(self, tag: str, attrs: list) -> None:
-        if tag == "script" and self._pending is None:
+        if tag == "script" and self._open_script is None:
             start = self._abs()
             raw = self.get_starttag_text() or ""
-            self._pending = (start, start + len(raw), self.getpos()[0], dict(attrs), raw)
+            self._open_script = (start, start + len(raw), self.getpos()[0], dict(attrs), raw)
 
     def handle_startendtag(self, tag: str, attrs: list) -> None:
         # `<script/>` — never emitted by the generators; recorded as an
         # empty-bodied block for completeness.
-        if tag == "script" and self._pending is None:
+        if tag == "script" and self._open_script is None:
             start = self._abs()
             raw = self.get_starttag_text() or ""
             end = start + len(raw)
@@ -105,8 +105,8 @@ class _ScriptCollector(HTMLParser):
             )
 
     def handle_endtag(self, tag: str) -> None:
-        if tag == "script" and self._pending is not None:
-            start, body_start, line, attrs, raw = self._pending
+        if tag == "script" and self._open_script is not None:
+            start, body_start, line, attrs, raw = self._open_script
             body_end = self._abs()
             gt = self._text.find(">", body_end)
             end = gt + 1 if gt >= 0 else len(self._text)
@@ -122,7 +122,7 @@ class _ScriptCollector(HTMLParser):
                     self._text[body_start:body_end],
                 )
             )
-            self._pending = None
+            self._open_script = None
 
 
 def iter_script_blocks(text: str) -> list[ScriptBlock]:

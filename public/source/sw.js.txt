@@ -1,6 +1,6 @@
 /*! trentpower.fr · /sw.js · generated · signed via /integrity.json */
 
-var CACHE = 'tp-2026-06-24.3aabdf6d-f65a7fe6-edition-2026-05-17-editorial-cohesion-rev1';
+var CACHE = 'tp-2026-06-24.cbe1f876-4b91e1b0-edition-2026-05-17-editorial-cohesion-rev1';
 
 // Critical precache — pages, core CSS/JS, manifest, favicon. Failure
 // to cache any of these aborts install: an offline visit could not
