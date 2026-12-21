@@ -118,7 +118,7 @@ jobs:
       # exact Playwright version from .github/requirements/visual-qa.txt;
       # the image carries the matching Chromium build, independent of the
       # runner's (unsupported) Ubuntu 26.04 host.
-      image: mcr.microsoft.com/playwright/python:v1.60.0-noble
+      image: mcr.microsoft.com/playwright/python:v1.61.0-noble
     steps:
       - name: Checkout
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
