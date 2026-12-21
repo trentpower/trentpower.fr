@@ -56,7 +56,7 @@ leaves the counts stale (the same machinery that keeps the percentage honest).
 ## Surfaces and floors (enforced in CI)
 
 `tools/quality/coverage.sh` reports three focused surfaces, each with a floor
-that `pr-checks.yml` fails below (via the hash-pinned `coverage==7.14.1` in
+that `pr-checks.yml` fails below (via the hash-pinned `coverage==7.15.2` in
 `.github/requirements/coverage.txt`):
 
 | surface                                           | floor | typical |
@@ -64,6 +64,53 @@ that `pr-checks.yml` fails below (via the hash-pinned `coverage==7.14.1` in
 | convergence + seal (signing-critical)             | 95%   | ~98%    |
 | ADR-0002 validators                               | 95%   | ~97%    |
 | broad quality-policy (validators + libs + verify) | 95%   | ~96%    |
+
+## Statement and branch coverage (OpenSSF Gold)
+
+`coverage.py` runs with `branch = True`, so one measurement carries both
+figures. The badge above remains coverage.py's combined percentage (96.5% raw
+in CI, published as 96%); the OpenSSF assessment uses these separate measures:
+
+| scope                                                 | statement coverage      | branch coverage         | Gold (90% / 80%) |
+| ----------------------------------------------------- | ----------------------- | ----------------------- | ---------------- |
+| declared unit-testable logic                          | **97.2%** (7,680/7,899) | **95.1%** (3,099/3,260) | meets both       |
+| broad `tools/` view — every `.coveragerc` source root | 69.5% (7,999/11,508)    | 71.4% (3,164/4,430)     | does not meet    |
+
+Both rows come from the same unit-suite run, not a second, special-purpose
+measurement. The second row is diagnostic: it includes the build generators,
+which are integration-tested by `build.sh` and the gate rather than unit-tested.
+It is **not** claimed as OpenSSF evidence, and it is not a whole-project
+integration figure. The declared scope for the criterion is the first row — the
+unit-testable logic that `sync_coverage.py` publishes and the broad floor
+enforces.
+
+Reproduce the figures from the existing reports:
+
+```sh
+bash tools/quality/coverage.sh
+python3 -m coverage report --precision=1 \
+  --include='tools/quality/*.py,tools/lib/*.py,tools/verify/*.py' \
+  --omit='tools/quality/tests/*,tools/quality/gate.py,tools/quality/lint.py'
+python3 - <<'PY'
+import json
+files = json.load(open('.build/coverage/coverage.json'))['files']
+scopes = {
+    'unit-testable': (('tools/quality/', 'tools/lib/', 'tools/verify/'),
+                      ('tools/quality/tests/', 'tools/quality/gate.py', 'tools/quality/lint.py')),
+    'broad-tools': (('tools/build/', 'tools/quality/', 'tools/lib/', 'tools/verify/'),
+                    ('tools/quality/tests/', 'tools/quality/gate.py', 'tools/quality/lint.py')),
+}
+for label, (roots, omit) in scopes.items():
+    rows = [v['summary'] for k, v in files.items()
+            if any(k.startswith(r) for r in roots) and not any(k.startswith(o) for o in omit)]
+    stmts = sum(r['num_statements'] for r in rows)
+    covered = sum(r['covered_lines'] for r in rows)
+    branches = sum(r['num_branches'] for r in rows)
+    covered_branches = sum(r['covered_branches'] for r in rows)
+    print(f"{label}: statements {covered}/{stmts} = {100*covered/stmts:.1f}% · "
+          f"branches {covered_branches}/{branches} = {100*covered_branches/branches:.1f}%")
+PY
+```
 
 ### The floor is deploy-blocking — enforced in both the build and CI
 
