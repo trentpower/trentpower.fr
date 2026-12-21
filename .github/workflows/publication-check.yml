@@ -114,23 +114,30 @@ jobs:
     # the contact sheets as a run artefact for human review.
     runs-on: ubuntu-latest
     continue-on-error: true
+    container:
+      # exact Playwright version from .github/requirements/visual-qa.txt;
+      # the image carries the matching Chromium build, independent of the
+      # runner's (unsupported) Ubuntu 26.04 host.
+      image: mcr.microsoft.com/playwright/python:v1.60.0-noble
     steps:
       - name: Checkout
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
 
-      - name: Install python + Pillow
+      - name: Verify Playwright chromium
         run: |
-          sudo apt-get update
-          sudo apt-get install -y python3 python3-pil python3-pip
+          python3 -m pip install --quiet --root-user-action=ignore --break-system-packages Pillow
+          python3 -m playwright --version
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              print("chromium", browser.version)
+              browser.close()
+          PY
 
       - name: Restore licensed font binaries (verified against signed manifest)
         run: python3 tools/build/fetch_licensed_fonts.py
-
-      - name: Install Playwright chromium (best effort)
-        run: |
-          python3 -m pip install --break-system-packages --quiet --require-hashes -r .github/requirements/visual-qa.txt \
-            && python3 -m playwright install --with-deps chromium \
-            || echo "::notice::playwright unavailable — visual QA will be skipped"
 
       - name: Capture contact sheets
         run: python3 tools/visual/capture_contact_sheet.py
