@@ -177,7 +177,7 @@ jobs:
           chmod +x "$HOME/.local/bin/osv-scanner"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Scan dependencies for known vulnerabilities (fail-closed)
-        run: osv-scanner scan source --recursive --config=osv-scanner.toml .
+        run: bash tools/security/scan_dependencies.sh
 
   reuse:
     # blocking — REUSE (reuse.software) licensing compliance. Every tracked file

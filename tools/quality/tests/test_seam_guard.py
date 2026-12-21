@@ -65,6 +65,7 @@ class Allowlist(unittest.TestCase):
                     "test_public_readiness.py",
                     "test_validate_docs_freshness.py",
                     "test_validate_docs_links.py",
+                    "test_sca_scan.py",
                 }
             ),
         )
