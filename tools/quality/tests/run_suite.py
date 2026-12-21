@@ -43,6 +43,7 @@ _fixture.bootstrap()
 #   test_public_readiness.py      ExternalInterface — real main() over real git
 #   test_validate_docs_freshness.py  ExternalInterface — main() over the real repo
 #   test_validate_docs_links.py      ExternalInterface — main() over the real repo
+#   test_sca_scan.py               executes the SCA wrapper with a fake scanner
 # A future ACCIDENTAL seam bypass in any OTHER file still fails the guard.
 SLOW_ALLOWLIST = frozenset(
     {
@@ -52,6 +53,7 @@ SLOW_ALLOWLIST = frozenset(
         "test_public_readiness.py",
         "test_validate_docs_freshness.py",
         "test_validate_docs_links.py",
+        "test_sca_scan.py",
     }
 )
 
